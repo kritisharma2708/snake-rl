@@ -1,0 +1,33 @@
+# Grid
+GRID_SIZE = 20       # 20x20 cells
+BLOCK_SIZE = 20      # pixels per cell
+WINDOW_SIZE = GRID_SIZE * BLOCK_SIZE  # 400x400 pixels
+
+# Rewards
+REWARD_EAT = 10
+REWARD_DIE = -10
+REWARD_STEP = 0
+
+# Timeout: max steps without eating before episode ends
+MAX_STEPS_PER_FOOD = 100
+
+# Colors (RGB)
+COLOR_BG = (0, 0, 0)
+COLOR_GRID = (40, 40, 40)
+COLOR_SNAKE_HEAD = (0, 200, 0)
+COLOR_SNAKE_BODY = (0, 150, 0)
+COLOR_FOOD = (200, 0, 0)
+COLOR_TEXT = (255, 255, 255)
+COLOR_OVERLAY = (0, 0, 0, 180)
+
+# Rendering
+FPS = 10
+
+# Training hyperparameters
+AGENT_MAX_MEMORY = 100_000
+AGENT_BATCH_SIZE = 1_000
+AGENT_LR = 0.001
+AGENT_GAMMA = 0.9
+AGENT_EPSILON_START = 1.0
+AGENT_EPSILON_MIN = 0.01
+AGENT_EPSILON_DECAY = 0.995
